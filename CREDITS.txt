@@ -1,0 +1,3 @@
+Don't Wake Armin - drawings, 3D models, animations, code and melodies made for this game.
+Instruments: FluidR3 GM SoundFont by Frank Wen (MIT licence), played with FluidSynth.
+Font: Fredoka (SIL Open Font License).
