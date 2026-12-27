@@ -1,3 +1,4 @@
 Don't Wake Armin - drawings, 3D models, animations, code and melodies made for this game.
 Instruments: FluidR3 GM SoundFont by Frank Wen (MIT licence), played with FluidSynth.
 Font: Fredoka (SIL Open Font License).
+Some creature voices are edited from "Oculus Audio Pack 01" by Oculus VR, LLC (CC BY 4.0) and from rubberduck, OpenGameArt (CC0).
