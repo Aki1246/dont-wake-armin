@@ -8,8 +8,8 @@
   "background_color": "#1688b2",
   "theme_color": "#1688b2",
   "icons": [
-    {"src": "armin-180.png?i=3", "sizes": "180x180", "type": "image/png", "purpose": "any"},
-    {"src": "armin-192.png?i=3", "sizes": "192x192", "type": "image/png"},
-    {"src": "armin-512.png?i=3", "sizes": "512x512", "type": "image/png"}
+    {"src": "armin-180.png?i=4", "sizes": "180x180", "type": "image/png", "purpose": "any"},
+    {"src": "armin-192.png?i=4", "sizes": "192x192", "type": "image/png"},
+    {"src": "armin-512.png?i=4", "sizes": "512x512", "type": "image/png"}
   ]
 }
